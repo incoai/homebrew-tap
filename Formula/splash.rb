@@ -10,13 +10,13 @@ end
 class Splash < Formula
   desc "Local inference engine for Apple silicon, built around the model"
   homepage "https://github.com/incoai/splash"
-  url "https://github.com/incoai/splash/releases/download/1.7.6/splash-1.7.6-arm64-macos26.tar.gz"
-  sha256 "c46573ebf623a2a7e54c9a1a8b676783bdca6a9ff013a47cf26743f75ef93765"
+  url "https://github.com/incoai/splash/releases/download/1.7.7/splash-1.7.7-arm64-macos26.tar.gz"
+  sha256 "22a2dd6e6be1d083ef8f7f3638a2b995109f7291e731ef553ad88020a720c69b"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/incoai/splash/releases/download/1.7.6"
-    sha256 cellar: :any, arm64_tahoe: "5617dbfeb87ac211f7695f790fd75a4a848c1a5337966262978db8d0ac3c91e4"
+    root_url "https://github.com/incoai/splash/releases/download/1.7.7"
+    sha256 cellar: :any, arm64_tahoe: "b8477dfb10d79bef025290c9f64524d298dc4a771031bd0be50b24a4b0545169"
   end
 
   depends_on arch: :arm64
@@ -28,7 +28,7 @@ class Splash < Formula
     (bin/"splash").write <<~SH
       #!/bin/sh
       export PYTHONDONTWRITEBYTECODE=1
-      exec "#{opt_libexec}/python/bin/python3" -u "#{opt_libexec}/install/launcher.py" "$@"
+      exec "#{opt_libexec}/python/bin/python3" -s -u "#{opt_libexec}/install/launcher.py" "$@"
     SH
     chmod 0755, bin/"splash"
     zsh_completion.install_symlink libexec/"install/completions/_splash"
