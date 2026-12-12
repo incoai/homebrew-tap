@@ -1,6 +1,6 @@
 cask "splash-app" do
-  version "1.8.0"
-  sha256 "2691c72a9e6e4efc38798cb16934a54d519e112bb5e8dea34d6caf82d54bb43a"
+  version "1.8.1"
+  sha256 "e4ac59c6c07a7f9eeca14d3b26f77fbe2ef681046966601fc87d0b3a17124d10"
 
   url "https://github.com/incoai/splash/releases/download/#{version}/Splash-#{version}.dmg"
   name "Splash"
