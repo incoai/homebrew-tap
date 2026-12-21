@@ -10,13 +10,13 @@ end
 class Splash < Formula
   desc "Local inference engine for Apple silicon, built around the model"
   homepage "https://github.com/incoai/splash"
-  url "https://github.com/incoai/splash/releases/download/1.9.0/splash-1.9.0-arm64-macos26.tar.gz"
-  sha256 "96a41123b4618e9023dbea8360a407200884be4b99f16c18652344a395a8bfe3"
+  url "https://github.com/incoai/splash/releases/download/1.9.1/splash-1.9.1-arm64-macos26.tar.gz"
+  sha256 "67166819ab453bf2ffa222d77ff50bfbe1e08e7b7c54a100a3606fe1c158df94"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/incoai/splash/releases/download/1.9.0"
-    sha256 cellar: :any, arm64_tahoe: "599c9b99106c74b1a542ceba92dc535ae2c69635abf7c9b2715bf12ad1cf39f2"
+    root_url "https://github.com/incoai/splash/releases/download/1.9.1"
+    sha256 cellar: :any, arm64_tahoe: "b0df907a5bed7ce4bfc925ddad75b66a33a951d4e8aeabf7eba499d8c00e9d46"
   end
 
   depends_on arch: :arm64
